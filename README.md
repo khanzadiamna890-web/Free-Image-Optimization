@@ -1,2 +1,1 @@
-# Free-Image-Optimization
-Professional-grade image processing with compression up to 90% smaller, filters, cropping, and rotation - all processed locally for maximum privacy.
+Free Image Optimization Tool to compress, resize, and optimize images online without losing quality. Improve website speed, SEO, and user experience in seconds.
